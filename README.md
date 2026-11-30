@@ -2,7 +2,7 @@
 
 A beginner-friendly Python utility for local domain control on Windows, built around Python's standard library (`pathlib`, `shutil`, `re`) with automatic `hosts.bak` backups before every edit.
 
-**Project Team:** Sujal (2601730246) · Mayank Bodwal (2601730239) · Krishav (2601730210)
+**Project Team:** Sujal (2601730246) · Mayank Bodwal (2601730239) · Krishav raj (2601730210)
 
 ---
 
