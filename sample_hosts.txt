@@ -1,5 +1,5 @@
 # Copyright (c) Microsoft Corp.
-# Sample Windows hosts file with Website Blocker entries
+# Sample Windows hosts file with the Website Blocker entries
 127.0.0.1 localhost
 ::1 localhost
 
