@@ -1,5 +1,5 @@
 """
-tests.py - Phase 4 Test Suite for Website Blocker.
+tests.py-Phase 4 Test Suite for Website Blocker.
 
 Tests valid, invalid, and boundary inputs plus exception handling
 (PermissionError, FileNotFoundError, ValueError) using a temporary
