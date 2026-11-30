@@ -89,7 +89,7 @@ def generate_charts(hosts_path: Path = SAMPLE_HOSTS) -> list[Path]:
         plt.close()
         saved.append(p2)
 
-    return saved
+ return saved
 
 
 if __name__ == "__main__":
