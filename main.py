@@ -15,7 +15,6 @@ from blocker import (
 )
 import storage
 
-
 def prompt_website() -> str:
     """Prompt the user for a website domain and validate it."""
     while True:
