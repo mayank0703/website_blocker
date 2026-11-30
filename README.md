@@ -20,8 +20,6 @@ website_blocker/
 └── README.md           # Documentation & execution steps
 ```
 
----
-
 ## Core Features
 
 1. **Block a website** — Normalizes input (strips `https://`, `www.`, paths), validates the domain, and writes both `<domain>` and `www.<domain>` pointing to `127.0.0.1` without duplicates.
