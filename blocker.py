@@ -78,7 +78,6 @@ def get_blocked_sites(lines: list[str]) -> list[str]:
                 sites.add(parts[1].lower().removeprefix("www."))
     return sorted(sites)
 
-
 def clear_all_blocks(lines: list[str]) -> tuple[list[str], int]:
     """
     Remove all 127.0.0.1 redirect entries except localhost.
