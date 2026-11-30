@@ -1,5 +1,5 @@
 """
-storage.py - Safe Hosts File I/O Layer for Website Blocker.
+storage.py-Safe Hosts File I/O Layer for Website Blocker.
 
 Uses only Python's standard library (pathlib, shutil) to read the Windows
 hosts file and create an automatic backup (hosts.bak) before every write.
