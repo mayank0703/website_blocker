@@ -28,6 +28,14 @@ website_blocker/
 4. **Unblock everything** — Clears all blocked domain redirects (with confirmation) while preserving `localhost` and system comments.
 5. **Safe file edits** — Automatically creates `hosts.bak` via `shutil.copy2` before writing to `C:\Windows\System32\drivers\etc\hosts`.
 
+## Contributors
+
+| Name | Roll Number | GitHub |
+|---|---|---|
+| Mayank Bodwal | 2601730239 | [@mayank0703](https://github.com/mayank0703) |
+| Sujal Choudhary | 2601730246 | [@i-amsujal](https://github.com/i-amsujal) |
+| Krishav | 2601730210 | — |
+
 ---
 
 ## How to Run on Windows
