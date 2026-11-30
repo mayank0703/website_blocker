@@ -48,6 +48,11 @@ website_blocker/
   ```bash
   python tests.py
 
+- **Generate Phase 3 charts** (requires `pandas` and `matplotlib`):
+  ```bash
+  python analytics.py
+  ```
+
   ## Contributors
 
 | Name | Roll Number | GitHub |
@@ -55,8 +60,4 @@ website_blocker/
 | Mayank Bodwal | 2601730239 | [@mayank0703](https://github.com/mayank0703) |
 | Sujal Choudhary | 2601730246 | [@i-amsujal](https://github.com/i-amsujal) |
 | Krishav | 2601730210 | [@krishav4raj-boop](https://github.com/krishav4raj-boop) |
-  ```
-- **Generate Phase 3 charts** (requires `pandas` and `matplotlib`):
-  ```bash
-  python analytics.py
   ```
